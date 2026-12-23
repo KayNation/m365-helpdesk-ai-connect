@@ -1,0 +1,7 @@
+# Test evidence
+- Build: passed (Vite 7.3.8, integration uses installed @tensorpass/aiconnect 0.1.26).
+- Unit checks: 15/15 passed including no-wallet presentation and declined/connected state rendering decisions; tool lookup and rejection.
+- Browser: hosted v1 visited as owner, five cards rendered, “sharing link” returned SP-01, expansion exposed its safety note and access steps, unrelated search returned zero results; actual SDK reported no wallet and offered OpenRouter sign-in. No real provider answer was inferred. Initial localhost preview was unreachable.
+- Hosted v2: public domain-specific site identifier issued. Actual AI Connect SDK detected no wallet, then offered guest answers. Submitted a fictional SharePoint question. The TensorPass gateway returned “Free answers are not available here. Sign in to keep going.” UI showed a failure and retained the knowledge base. This is a PASS for observed provider-error handling, a BLOCK for answer generation in this environment. No answer was fabricated. No paid plan was purchased.
+- Authenticated provider answer and actual wallet approval/decline are still untested. Declined state is unit-tested only.
+- To finish: open the hosted demo in a fresh browser, verify no-wallet UI and browse an article; only with an authorized wallet or account, connect, ask for a fictional article, compare the answer to the cited article, disconnect and verify chat is closed.
