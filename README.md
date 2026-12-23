@@ -2,6 +2,8 @@
 
 Independent sample project prepared with AI assistance for the TensorPass Support Specialist application. It demonstrates a small, searchable Microsoft 365 knowledge base and an integration with TensorPass's real AI Connect JavaScript SDK (0.1.26); it is not a production support system, a Microsoft product, or work performed for an actual customer.
 
+[Live public demo](https://m365-helpdesk-ai-connect.kayode-aro-4307.chatgpt.site/)
+
 ## What it does
 - Five fictional support articles: Outlook sign-in and mail flow, OneDrive sync, SharePoint link permissions and onboarding.
 - The catalog is searchable even if no AI wallet is installed.
@@ -24,7 +26,7 @@ The hosted test was performed on December 23; see [TESTING.md](TESTING.md) for t
 npm test
 npm run build
 ```
-Fifteen unit checks cover exact lookup, unsupported and malformed tool requests, and UI presentation states including no wallet and a declined connection. A passing state unit test is not a successful live provider sign-in or generated answer. See TESTING.md for the observed result and remaining end-to-end checks.
+Fifteen unit checks cover exact lookup, unsupported and malformed tool requests, and UI presentation states including no wallet and a declined connection. The public site and authenticated TensorPass answer path were separately verified. A guest request was refused; the earlier error remains documented. See TESTING.md for exact results and remaining checks.
 
 ## References
 - [TensorPass JavaScript quickstart](https://tensorpass.app/docs/quickstart/javascript)
